@@ -19,9 +19,15 @@ I make sure data, and the models trained on it, can be trusted.
 
 ### [Health Data Quality Analysis](https://github.com/ofernandomaciel/health-data-quality-analysis)
 
-An audit of a public heart disease dataset (UCI/Kaggle). Of 1,025 records, **723 were duplicates (70.5%)**, enough to compromise any predictive model trained on them. The deduplicated dataset has 302 records.
+An audit of a public heart disease dataset (UCI/Kaggle) that found three problems able to compromise any predictive model trained on it:
+
+- **723 duplicates** in 1,025 records (70.5%)
+- **Inverted diagnosis label:** the group usually read as "with disease" had healthier values in all five indicators compared
+- **6 records with invalid codes**, flagged rather than deleted
 
 `Python` `pandas` `Matplotlib` `Seaborn` `Jupyter`
+
+[![Charts from the heart disease dataset, in Portuguese: age, disease by sex, cholesterol, and age vs maximum heart rate](https://raw.githubusercontent.com/ofernandomaciel/health-data-quality-analysis/main/reports/analise_exploratoria.png)](https://github.com/ofernandomaciel/health-data-quality-analysis)
 
 ### Also here
 
@@ -57,7 +63,7 @@ Trabalho para que os dados, e os modelos treinados com eles, sejam confiáveis.
 - Mais de 300 textos anotados em português, inglês e espanhol para treinamento e avaliação de LLMs
 - Cerca de 500 alunos de 6 nacionalidades orientados em IA, Dados e Cibersegurança na SkillUp Online
 
-**Projeto em destaque:** [Análise de Qualidade de Dados de Saúde](https://github.com/ofernandomaciel/health-data-quality-analysis). Auditei 1.025 registros de um dataset público e identifiquei 723 duplicados (70,5%), que comprometeriam qualquer modelo preditivo.
+**Projeto em destaque:** [Análise de Qualidade de Dados de Saúde](https://github.com/ofernandomaciel/health-data-quality-analysis). Auditei 1.025 registros de um dataset público e encontrei três problemas que comprometeriam qualquer modelo preditivo: 723 duplicados (70,5%), rótulo de diagnóstico invertido e 6 registros com códigos inválidos.
 
 **Formação:** CST em Ciência de Dados e CST em Inteligência Artificial (Gran Faculdade, 2026). Pós-graduação em Engenharia de Dados e IA em andamento (Anhanguera, prevista para 2027).
 
