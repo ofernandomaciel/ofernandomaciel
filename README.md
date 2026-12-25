@@ -1,68 +1,64 @@
-<div align="center">
+# Fernando Maciel
 
-# Olá, eu sou Fernando Maciel! 👋
+**Data Analyst | Data Quality & LLM Evaluation | Python, SQL and Excel**
 
-### Desenvolvedor em transição para Data Science | QA | IA
+I make sure data, and the models trained on it, can be trusted.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ofernandomaciel)
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ofernandomaciel)
+[LinkedIn](https://www.linkedin.com/in/ofernandomaciel) · [Email](mailto:fernandomaciel@msn.com) · Araranguá, SC, Brazil · Open to remote roles
 
-</div>
+[Leia em português](#em-português)
 
----
+## About me
 
-## 👨‍💻 Sobre mim
+- 15+ years in quality control of technical content, across 500+ software localization projects
+- Data cleaning, exploratory analysis and visualization with Python and SQL since 2024
+- 300+ texts annotated in English, Portuguese and Spanish for LLM training and evaluation
+- Around 500 students of 6 nationalities coached in AI, Data and Cybersecurity at SkillUp Online
 
-- 🎓 Cursando **Tecnólogo em Inteligência Artificial** e **Ciências de Dados**
-- 🧠 Cursando **Formação Especialista em IA**
-- 📊 Cursando **CDPro — Cientista de Dados Profissional**
-- 📋 Cursando formação em **QA (Quality Assurance)**
-- 🔭 Construindo projetos que combinam **Data Science + QA + IA**
-- 🌱 Aprendendo **Python, SQL, TensorFlow e PyTorch**
-- 🎯 Foco em aplicações de IA para **saúde e finanças**
-- 📍 Brasil
+## Featured project
 
----
+### [Health Data Quality Analysis](https://github.com/ofernandomaciel/health-data-quality-analysis)
 
-## 🛠️ Tecnologias & Ferramentas
+An audit of a public heart disease dataset (UCI/Kaggle). Of 1,025 records, **723 were duplicates (70.5%)**, enough to compromise any predictive model trained on them. The deduplicated dataset has 302 records.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
-![Google Gemini](https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=google&logoColor=white)
+`Python` `pandas` `Matplotlib` `Seaborn` `Jupyter`
 
----
+### Also here
 
-## 🚀 Projetos em Destaque
+- [CapiSolutions website](https://github.com/ofernandomaciel/capisolutions-site): company website built with Next.js, React and TypeScript
 
-### 🔬 [Health Data Quality Analysis](https://github.com/ofernandomaciel/health-data-quality-analysis)
-Análise exploratória de dados de saúde com foco em qualidade de dados.
-Identificou que **70,5% dos registros eram duplicatas** — problema crítico para modelos de ML.
-`Python` `Pandas` `Matplotlib` `Seaborn` `QA`
+## Skills
 
-### 🤖 [QA Bug Classifier AI](https://github.com/ofernandomaciel/qa-bug-classifier-ai)
-Classificador automático de bugs usando Google Gemini.
-Recebe descrições em texto e retorna severidade, categoria e sugestão de ação.
-`Python` `Google Gemini API` `QA` `IA`
+| Area | Tools and topics |
+| --- | --- |
+| Data analysis | Python, SQL, Excel, pandas, NumPy, Matplotlib, Seaborn, EDA |
+| AI and LLMs | Data annotation, LLM evaluation, NLP, generative AI, prompt engineering |
+| Tools | Jupyter Notebook, Git, GitHub, Supabase |
+| Currently studying | Machine learning, ETL, data pipelines, Apache Spark |
+
+## Education
+
+- Postgraduate Certificate, Data Engineering and AI, Anhanguera (in progress, expected 2027)
+- Associate Degree in Technology, Data Science, Gran Faculdade (2026)
+- Associate Degree in Technology, Artificial Intelligence, Gran Faculdade (2026)
+
+**Languages:** Portuguese (native), English (C2), Spanish (professional)
 
 ---
 
-## 📊 GitHub Stats
+## Em português
 
-<div align="center">
+**Analista de Dados | Qualidade de Dados e Avaliação de LLMs | Python, SQL e Excel**
 
-![Fernando's GitHub Stats](https://github-readme-stats.vercel.app/api?username=ofernandomaciel&show_icons=true&theme=tokyonight&hide_border=true)
+Trabalho para que os dados, e os modelos treinados com eles, sejam confiáveis.
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ofernandomaciel&layout=compact&theme=tokyonight&hide_border=true)
+- Mais de 15 anos em controle de qualidade de conteúdo técnico, em mais de 500 projetos de localização de software
+- Limpeza, análise exploratória e visualização de dados com Python e SQL desde 2024
+- Mais de 300 textos anotados em português, inglês e espanhol para treinamento e avaliação de LLMs
+- Cerca de 500 alunos de 6 nacionalidades orientados em IA, Dados e Cibersegurança na SkillUp Online
 
-</div>
+**Projeto em destaque:** [Análise de Qualidade de Dados de Saúde](https://github.com/ofernandomaciel/health-data-quality-analysis). Auditei 1.025 registros de um dataset público e identifiquei 723 duplicados (70,5%), que comprometeriam qualquer modelo preditivo.
 
----
+**Formação:** CST em Ciência de Dados e CST em Inteligência Artificial (Gran Faculdade, 2026). Pós-graduação em Engenharia de Dados e IA em andamento (Anhanguera, prevista para 2027).
 
-<div align="center">
-
-💬 *"Combinando Data Science, QA e IA para construir soluções mais confiáveis."*
-
-</div>
+**Contato:** [LinkedIn](https://www.linkedin.com/in/ofernandomaciel) · [E-mail](mailto:fernandomaciel@msn.com)
